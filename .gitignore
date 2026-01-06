@@ -1,0 +1,29 @@
+# Ignore everything under 0_Input except the year_location_info_previous.csv file
+/0_Input/*
+!/0_Input/year_location_info_previous.csv
+
+# Common binary and large outputs
+*.npy
+*.npz
+*.gz
+*.zip
+*.tar
+*.tar.gz
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# R
+.Rhistory
+.RData
+
+# Logs and temp
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
